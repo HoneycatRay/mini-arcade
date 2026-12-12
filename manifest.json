@@ -1,0 +1,24 @@
+{
+    "name": "Mini Arcade → Honeycat Arcade",
+    "short_name": "Honeycat Arcade",
+    "description": "Mini Arcade 已升級為 Honeycat Arcade 的平台引導頁。",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f5f5f7",
+    "theme_color": "#f5f5f7",
+    "icons": [
+        {
+            "src": "./assets/icons/mini-arcade-logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "./assets/icons/logo-icon-light.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
