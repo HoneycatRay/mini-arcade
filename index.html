@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Arcade 已升級為 Honeycat Arcade</title>
+    <meta
+        name="description"
+        content="Mini Arcade 已正式升級並更名為 Honeycat Arcade，帶來 7 款離線小遊戲、全新《蜂蜜貓打排球》、PWA 離線支援與行動裝置操控優化。"
+    >
+    <meta
+        name="theme-color"
+        content="#f5f5f7"
+        media="(prefers-color-scheme: light)"
+    >
+    <meta
+        name="theme-color"
+        content="#000000"
+        media="(prefers-color-scheme: dark)"
+    >
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/mini-arcade-logo.svg">
+    <link rel="apple-touch-icon" href="assets/icons/logo-icon-light.svg">
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <span class="site-tag">平台升級通知</span>
+            <button
+                id="themeToggleButton"
+                type="button"
+                class="theme-toggle"
+                aria-label="切換為深色模式"
+                aria-pressed="false"
+            >
+                <span class="theme-toggle-icon" aria-hidden="true">
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4.2"/>
+                        <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.5 8.5 0 1 0 10.9 10.9Z"/>
+                    </svg>
+                </span>
+                <span id="themeToggleLabel" class="theme-toggle-label">深色模式</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="upgrade-card" aria-labelledby="upgradeTitle">
+            <div
+                class="brand-comparison"
+                role="group"
+                aria-label="品牌升級對照：由舊版 Mini Arcade 升級為新版 Honeycat Arcade"
+            >
+                <div class="brand-tile">
+                    <div class="brand-logo-frame brand-logo-frame--legacy">
+                        <img
+                            src="assets/icons/mini-arcade-logo.svg"
+                            alt="舊版 Mini Arcade Logo"
+                            class="brand-logo-img"
+                            width="76"
+                            height="76"
+                        >
+                    </div>
+                    <div class="brand-caption">
+                        <span class="brand-badge brand-badge--legacy">舊版</span>
+                        <span class="brand-name">Mini Arcade</span>
+                    </div>
+                </div>
+
+                <div class="brand-transition" aria-hidden="true">
+                    <span class="brand-transition-pill">升級改版</span>
+                    <svg class="brand-arrow-svg" viewBox="0 0 36 16" width="36" height="16" fill="none">
+                        <path d="M2 8h30m0 0-5.5-5.5M32 8l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <div class="brand-tile">
+                    <div class="brand-logo-frame brand-logo-frame--new">
+                        <img
+                            src="assets/icons/logo-icon-light.svg"
+                            alt="新版 Honeycat Arcade Logo"
+                            class="brand-logo-img hc-logo hc-logo--light"
+                            width="76"
+                            height="76"
+                        >
+                        <img
+                            src="assets/icons/logo-icon-dark.svg"
+                            alt="新版 Honeycat Arcade Logo"
+                            class="brand-logo-img hc-logo hc-logo--dark"
+                            width="76"
+                            height="76"
+                        >
+                    </div>
+                    <div class="brand-caption">
+                        <span class="brand-badge brand-badge--new">新版</span>
+                        <span class="brand-name">Honeycat Arcade</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="upgrade-header">
+                <h1 id="upgradeTitle" class="upgrade-title">
+                    Mini Arcade 已升級為 Honeycat Arcade
+                </h1>
+                <p class="upgrade-subtitle">
+                    舊版網址已停止更新。我們已全面升級並搬遷至全新平台，保留輕巧流暢的手感，並帶來更多遊戲與全新功能。
+                </p>
+            </div>
+
+            <ul class="feature-list" aria-label="新版平台重點特色">
+                <li class="feature-item">
+                    <span class="feature-dot" aria-hidden="true"></span>
+                    <div>
+                        <strong>7 款經典與原創小遊戲</strong>
+                        <span>收錄貪食蛇、2048、踩地雷、俄羅斯方塊、Flappy Sky、越野對決與全新作品。</span>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <span class="feature-dot" aria-hidden="true"></span>
+                    <div>
+                        <strong>全新《蜂蜜貓打排球》</strong>
+                        <span>節奏明快的原創排球對戰遊戲，支援單人挑戰與雙人同樂。</span>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <span class="feature-dot" aria-hidden="true"></span>
+                    <div>
+                        <strong>PWA 離線支援</strong>
+                        <span>可安裝至桌面或手機主畫面，沒有網路也能隨時開玩。</span>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <span class="feature-dot" aria-hidden="true"></span>
+                    <div>
+                        <strong>搜尋與收藏大廳</strong>
+                        <span>支援關鍵字搜尋、分類篩選、置頂收藏，以及成就勳章與每日挑戰。</span>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <span class="feature-dot" aria-hidden="true"></span>
+                    <div>
+                        <strong>音效與行動裝置操控優化</strong>
+                        <span>內建 Web Audio 即時音效、柔霧浮動虛擬搖桿與遊戲手把支援。</span>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="cta-group">
+                <a
+                    id="primaryCtaLink"
+                    class="primary-button"
+                    href="https://honeycatray.github.io/honeycat-arcade/"
+                    rel="noopener noreferrer"
+                >
+                    <span>前往新版 Honeycat Arcade</span>
+                    <svg class="cta-arrow-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                        <path d="M4.5 10h11m0 0-4.5-4.5M15.5 10 11 14.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <p id="preservedParamsNote" class="preserved-params-note" hidden></p>
+                <div class="secondary-actions">
+                    <a
+                        class="secondary-link"
+                        href="https://github.com/HoneycatRay/honeycat-arcade"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>前往新版 GitHub Repo</span>
+                        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                            <path d="M5.5 3.5h7v7m0-7-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <span class="target-domain" aria-label="新版平台網址">
+                        honeycatray.github.io/honeycat-arcade
+                    </span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Mini Arcade 平台搬遷引導頁 · 感謝支持</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
