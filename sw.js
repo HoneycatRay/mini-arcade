@@ -2,12 +2,12 @@
  * Mini Arcade Upgrade Notice
  * Service Worker
  *
- * 遞增快取版本至 v20，確保曾造訪舊版 Mini Arcade 的訪客在連線後
+ * 遞增快取版本至 v21，確保曾造訪舊版 Mini Arcade 的訪客在連線後
  * 立即清除舊版快取並顯示「已升級為 Honeycat Arcade」引導頁。
  */
 
 const CACHE_PREFIX = "mini-arcade-notice-";
-const CACHE_NAME = `${CACHE_PREFIX}v20`;
+const CACHE_NAME = `${CACHE_PREFIX}v21`;
 const LEGACY_CACHE_PATTERN = /^mini-arcade-v([1-9]|1[0-8])$/;
 
 const PRECACHE_ASSETS = [
@@ -17,7 +17,8 @@ const PRECACHE_ASSETS = [
     "./css/main.css",
     "./js/theme-init.js",
     "./js/app.js",
-    "./assets/icons/mini-arcade-logo.svg",
+    "./assets/icons/mini-arcade-logo-light.png",
+    "./assets/icons/mini-arcade-logo-dark.png",
     "./assets/icons/logo-icon-light.svg",
     "./assets/icons/logo-icon-dark.svg"
 ];
