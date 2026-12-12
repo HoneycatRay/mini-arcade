@@ -42,7 +42,7 @@
         themeToggleButton.setAttribute("aria-pressed", String(isDark));
         themeToggleButton.setAttribute(
             "aria-label",
-            isDark ? "切換為淺色主題" : "切換為深色主題"
+            isDark ? "切換為淺色模式" : "切換為深色模式"
         );
 
         if (themeToggleLabel) {
@@ -50,17 +50,21 @@
         }
     }
 
+    let hasManualOverride = false;
+
     function applyTheme(theme, persist = false) {
         document.documentElement.dataset.theme = theme;
         syncThemeButton(theme);
 
         if (persist) {
+            hasManualOverride = true;
             saveTheme(theme);
         }
     }
 
     const initialSavedTheme = readSavedTheme();
     if (initialSavedTheme) {
+        hasManualOverride = true;
         applyTheme(initialSavedTheme, false);
     } else {
         syncThemeButton(resolveActiveTheme());
@@ -74,7 +78,7 @@
     }
 
     function handleSystemThemeChange() {
-        if (!readSavedTheme()) {
+        if (!hasManualOverride && !readSavedTheme()) {
             delete document.documentElement.dataset.theme;
             syncThemeButton(resolveActiveTheme());
         }

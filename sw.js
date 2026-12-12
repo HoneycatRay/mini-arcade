@@ -6,8 +6,9 @@
  * 立即清除舊版快取並顯示「已升級為 Honeycat Arcade」引導頁。
  */
 
-const CACHE_PREFIX = "mini-arcade-";
+const CACHE_PREFIX = "mini-arcade-notice-";
 const CACHE_NAME = `${CACHE_PREFIX}v20`;
+const LEGACY_CACHE_PATTERN = /^mini-arcade-v([1-9]|1[0-8])$/;
 
 const PRECACHE_ASSETS = [
     "./",
@@ -64,7 +65,12 @@ self.addEventListener("activate", event => {
             .then(cacheNames =>
                 Promise.all(
                     cacheNames
-                        .filter(cacheName => cacheName !== CACHE_NAME)
+                        .filter(
+                            cacheName =>
+                                (cacheName.startsWith(CACHE_PREFIX) &&
+                                    cacheName !== CACHE_NAME) ||
+                                LEGACY_CACHE_PATTERN.test(cacheName)
+                        )
                         .map(cacheName => caches.delete(cacheName))
                 )
             )
