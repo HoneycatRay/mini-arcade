@@ -9,9 +9,9 @@
     "theme_color": "#f5f5f7",
     "icons": [
         {
-            "src": "./assets/icons/mini-arcade-logo.svg",
-            "sizes": "any",
-            "type": "image/svg+xml",
+            "src": "./assets/icons/mini-arcade-logo-light.png",
+            "sizes": "150x150",
+            "type": "image/png",
             "purpose": "any"
         },
         {

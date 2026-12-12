@@ -283,7 +283,7 @@ body {
 }
 
 .brand-logo-frame--legacy {
-    opacity: 0.92;
+    opacity: 1;
 }
 
 .brand-logo-img {
@@ -294,23 +294,28 @@ body {
     border-radius: 15px;
 }
 
+.theme-logo--dark,
 .hc-logo--dark {
     display: none;
 }
 
+[data-theme="dark"] .theme-logo--light,
 [data-theme="dark"] .hc-logo--light {
     display: none;
 }
 
+[data-theme="dark"] .theme-logo--dark,
 [data-theme="dark"] .hc-logo--dark {
     display: block;
 }
 
 @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-logo--light,
     :root:not([data-theme="light"]) .hc-logo--light {
         display: none;
     }
 
+    :root:not([data-theme="light"]) .theme-logo--dark,
     :root:not([data-theme="light"]) .hc-logo--dark {
         display: block;
     }
